@@ -8,6 +8,8 @@ image:
   tag: "latest@sha256:42793ade552afc7bf5d644a6596a2a4cd71d2398ee46ade76f5598aec4772a97"
 
 domain: code.example.invalid
+
+ingressAnnotations: {}
 portHostRegex: "{subdomain:code-[0-9]+}\\.example\\.invalid"
 portHostCode: code-{{port}}.example.invalid
 forwardports: []

@@ -1,4 +1,4 @@
-ARG RUST_TAG=docker.io/rust:1-alpine@sha256:8d0e82abfdf9a38071e07cabc5afba4ddbe077631a80e4e742a760c38beadc33
+ARG RUST_TAG=docker.io/rust:1-alpine@sha256:18f976945a72e7862f00f6aa3b3c96e4abb0db4316dbb098498b0eb1b936c915
 ARG ALPINE_TAGORDIGEST=:latest@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 FROM ${RUST_TAG} AS build

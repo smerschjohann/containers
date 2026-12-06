@@ -5,7 +5,7 @@ mode: standard
 image:
   repository: "ghcr.io/smerschjohann/containers/fedbox-codeserver"
   pullPolicy: IfNotPresent
-  tag: "latest@sha256:05ab134696a312cf88efcfeb117c5f6bbab9da8e0365809b8d926cac986e68e3"
+  tag: "latest@sha256:11c2e889b5d33863d98747513274d9d21c0f23c1fb0945cc4aa95d123b17153a"
 
 domain: code.example.invalid
 

@@ -1,4 +1,4 @@
-FROM docker.io/library/golang:alpine@sha256:d2a2953d97dbb8118f3cb2bb1e6984f85449b4439aca1be3a0882f2df21af8c3 AS builder
+FROM docker.io/library/golang:alpine@sha256:116c17d8c68fa18fe4d06e6701246279c4640780f2b45d91282fa33b3bc8e3b1 AS builder
 WORKDIR /app
 
 RUN apk --update add --no-cache ca-certificates openssl git tzdata && update-ca-certificates

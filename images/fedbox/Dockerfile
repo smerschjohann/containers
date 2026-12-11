@@ -32,7 +32,7 @@ ARG VALS_VERSION=v0.53.0
 ARG GO_VERSION=1.27.0
 
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
-ARG KUBERNETES_VERSION=v1.37.3
+ARG KUBERNETES_VERSION=v1.37.4
 
 # renovate: datasource=github-releases depName=gokcehan/lf
 ARG LF_VERSION=r41
@@ -95,7 +95,7 @@ FROM fedbox as fedbox-vscode
 ARG TARGETARCH
 
 # renovate: datasource=github-releases depName=microsoft/vscode
-ARG VSCODE_VERSION=1.149.0
+ARG VSCODE_VERSION=1.150.0
 
 USER root
 
@@ -116,7 +116,7 @@ FROM fedbox as fedbox-codeserver
 ARG TARGETARCH
 
 # renovate: datasource=github-releases depName=coder/code-server
-ARG CODE_SERVER_VERSION=v4.149.0
+ARG CODE_SERVER_VERSION=v4.150.0
 
 USER root
 RUN curl -LO https://github.com/coder/code-server/releases/download/${CODE_SERVER_VERSION}/code-server-${CODE_SERVER_VERSION#v}-${TARGETARCH}.rpm && \

@@ -23,16 +23,16 @@ ENV PATH="/usr/local/go/bin:${PATH}"
 ARG HELM_VERSION=v4.3.3
 
 # renovate: datasource=github-releases depName=helmfile/helmfile
-ARG HELMFILE_VERSION=v1.8.7
+ARG HELMFILE_VERSION=v1.9.0
 
 # renovate: datasource=github-releases depName=helmfile/vals
-ARG VALS_VERSION=v0.53.0
+ARG VALS_VERSION=v0.54.0
 
 # Install Go from official tarball instead of distro package
 ARG GO_VERSION=1.27.0
 
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
-ARG KUBERNETES_VERSION=v1.37.4
+ARG KUBERNETES_VERSION=v1.38.0
 
 # renovate: datasource=github-releases depName=gokcehan/lf
 ARG LF_VERSION=r41
@@ -95,7 +95,7 @@ FROM fedbox as fedbox-vscode
 ARG TARGETARCH
 
 # renovate: datasource=github-releases depName=microsoft/vscode
-ARG VSCODE_VERSION=1.151.0
+ARG VSCODE_VERSION=1.151.1
 
 USER root
 

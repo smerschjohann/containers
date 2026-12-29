@@ -1,4 +1,4 @@
-FROM ghcr.io/linuxserver/webtop:fedora-kde@sha256:ee8683a952f7af6e929244ad2de581ebd9b4735a9e86f076dad4da88a0e42cdb AS fedtop
+FROM ghcr.io/linuxserver/webtop:fedora-kde@sha256:a14f249a0163b659333bdf5c26232b6eb9cd8920b1bb8637b5c0200893fc04be AS fedtop
 
 # renovate: datasource=github-releases depName=microsoft/vscode
 ARG VSCODE_VERSION=1.151.1
